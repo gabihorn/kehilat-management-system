@@ -1,0 +1,93 @@
+{
+  "common": {
+    "appName": "קהילת",
+    "appSubtitle": "מערכת ניהול",
+    "version": "גרסה 1.0",
+    "tagline": "משרתים את הקהילה שלנו"
+  },
+  "dashboard": {
+    "welcome": "שלום! ברוכים הבאים לניהול קהילת",
+    "subtitle": "מנהלים את הקהילה שלנו באהבה ומסירות",
+    "title": "לוח בקרה"
+  },
+  "sidebar": {
+    "dashboard": "לוח בקרה",
+    "dashboardDesc": "סקירה וניתוח",
+    "members": "חברים",
+    "membersDesc": "ניהול חברים",
+    "events": "אירועים",
+    "eventsDesc": "שירותים ופעילויות",
+    "donations": "תרומות",
+    "donationsDesc": "תרומות כספיות",
+    "volunteers": "מתנדבים",
+    "volunteersDesc": "עוזרי קהילה",
+    "education": "בית ספר לעברית",
+    "educationDesc": "תוכניות לימוד",
+    "communications": "תקשורת",
+    "communicationsDesc": "ניוזלטרים והודעות",
+    "reports": "דוחות",
+    "reportsDesc": "ניתוח ותובנות",
+    "facilities": "מתקנים",
+    "facilitiesDesc": "ניהול מבנים",
+    "settings": "הגדרות",
+    "settingsDesc": "הגדרות מערכת"
+  },
+  "stats": {
+    "activeMembers": "חברים פעילים",
+    "activeMembersChange": "+12 החודש",
+    "upcomingEvents": "אירועים קרובים",
+    "upcomingEventsChange": "השבוע",
+    "monthlyDonations": "תרומות חודשיות",
+    "monthlyDonationsChange": "+8% מהחודש שעבר",
+    "activeVolunteers": "מתנדבים פעילים",
+    "activeVolunteersChange": "מוכנים לעזור"
+  },
+  "events": {
+    "title": "אירועים קרובים",
+    "description": "פעילויות ושירותי קהילה",
+    "addEvent": "הוסף אירוע",
+    "attending": "משתתפים",
+    "shabbatService": "תפילת ערב שבת",
+    "shabbatServiceTime": "יום שישי, 19:30",
+    "torahStudy": "קבוצת לימוד תורה",
+    "torahStudyTime": "יום שבת, 10:00",
+    "communityDinner": "ארוחת קהילה",
+    "communityDinnerTime": "יום ראשון, 18:00",
+    "hebrewSchool": "בית ספר לעברית",
+    "hebrewSchoolTime": "יום שלישי, 16:00",
+    "typeService": "תפילה",
+    "typeStudy": "לימוד",
+    "typeSocial": "חברתי",
+    "typeEducation": "חינוך"
+  },
+  "members": {
+    "title": "חברים חדשים",
+    "description": "חברי קהילה חדשים",
+    "addMember": "הוסף חבר",
+    "status": "פעיל",
+    "joined": "הצטרף"
+  },
+  "actions": {
+    "quickActions": "פעולות מהירות",
+    "quickActionsDesc": "משימות נפוצות וקיצורי דרך",
+    "memberDirectory": "ספריית חברים",
+    "eventCalendar": "לוח אירועים",
+    "donations": "תרומות",
+    "hebrewSchool": "בית ספר לעברית"
+  },
+  "months": {
+    "dec": "דצמבר",
+    "nov": "נובמבר"
+  },
+  "days": {
+    "friday": "יום שישי",
+    "saturday": "יום שבת",
+    "sunday": "יום ראשון",
+    "tuesday": "יום שלישי"
+  },
+  "language": {
+    "current": "עברית",
+    "switch": "English",
+    "switchTo": "עבור לאנגלית"
+  }
+}

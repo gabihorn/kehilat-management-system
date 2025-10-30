@@ -1,5 +1,6 @@
 "use client"
 
+import { useTranslations } from 'next-intl'
 import { cn } from "@/lib/utils"
 import { Button } from "@/components/ui/button"
 import { ScrollArea } from "@/components/ui/scroll-area"
@@ -23,71 +24,74 @@ interface SidebarProps {
 }
 
 export function Sidebar({ activeModule, setActiveModule }: SidebarProps) {
+  const t = useTranslations('sidebar')
+  const tCommon = useTranslations('common')
+
   const menuItems = [
     {
       id: "dashboard",
-      label: "Dashboard",
+      label: t('dashboard'),
       icon: Home,
-      description: "Overview & Analytics",
+      description: t('dashboardDesc'),
     },
     {
       id: "members",
-      label: "Members",
+      label: t('members'),
       icon: Users,
-      description: "Member Management",
+      description: t('membersDesc'),
     },
     {
       id: "events",
-      label: "Events",
+      label: t('events'),
       icon: Calendar,
-      description: "Services & Activities",
+      description: t('eventsDesc'),
     },
     {
       id: "donations",
-      label: "Donations",
+      label: t('donations'),
       icon: DollarSign,
-      description: "Financial Contributions",
+      description: t('donationsDesc'),
     },
     {
       id: "volunteers",
-      label: "Volunteers",
+      label: t('volunteers'),
       icon: Heart,
-      description: "Community Helpers",
+      description: t('volunteersDesc'),
     },
     {
       id: "education",
-      label: "Hebrew School",
+      label: t('education'),
       icon: BookOpen,
-      description: "Educational Programs",
+      description: t('educationDesc'),
     },
     {
       id: "communications",
-      label: "Communications",
+      label: t('communications'),
       icon: MessageSquare,
-      description: "Newsletters & Announcements",
+      description: t('communicationsDesc'),
     },
     {
       id: "reports",
-      label: "Reports",
+      label: t('reports'),
       icon: BarChart3,
-      description: "Analytics & Insights",
+      description: t('reportsDesc'),
     },
     {
       id: "facilities",
-      label: "Facilities",
+      label: t('facilities'),
       icon: Building,
-      description: "Building Management",
+      description: t('facilitiesDesc'),
     },
     {
       id: "settings",
-      label: "Settings",
+      label: t('settings'),
       icon: Settings,
-      description: "System Configuration",
+      description: t('settingsDesc'),
     },
   ]
 
   return (
-    <div className="w-64 bg-white border-r border-gray-200 flex flex-col">
+    <div className="w-64 bg-white border-r border-gray-200 flex flex-col rtl:border-r-0 rtl:border-l">
       {/* Logo/Header */}
       <div className="p-6 border-b border-gray-200">
         <div className="flex items-center gap-3">
@@ -95,8 +99,8 @@ export function Sidebar({ activeModule, setActiveModule }: SidebarProps) {
             <Star className="h-6 w-6 text-white" />
           </div>
           <div>
-            <h2 className="font-bold text-gray-900">Kehilat</h2>
-            <p className="text-xs text-gray-500">Management Suite</p>
+            <h2 className="font-bold text-gray-900">{tCommon('appName')}</h2>
+            <p className="text-xs text-gray-500">{tCommon('appSubtitle')}</p>
           </div>
         </div>
       </div>
@@ -109,14 +113,14 @@ export function Sidebar({ activeModule, setActiveModule }: SidebarProps) {
               key={item.id}
               variant={activeModule === item.id ? "default" : "ghost"}
               className={cn(
-                "w-full justify-start h-auto p-3 text-left",
+                "w-full justify-start h-auto p-3 text-left rtl:text-right",
                 activeModule === item.id
                   ? "bg-blue-600 text-white hover:bg-blue-700"
                   : "text-gray-700 hover:bg-gray-100",
               )}
               onClick={() => setActiveModule(item.id)}
             >
-              <item.icon className="h-5 w-5 mr-3 flex-shrink-0" />
+              <item.icon className="h-5 w-5 mr-3 flex-shrink-0 rtl:mr-0 rtl:ml-3" />
               <div className="flex-1 min-w-0">
                 <div className="font-medium">{item.label}</div>
                 <div className={cn("text-xs truncate", activeModule === item.id ? "text-blue-100" : "text-gray-500")}>
@@ -131,8 +135,8 @@ export function Sidebar({ activeModule, setActiveModule }: SidebarProps) {
       {/* Footer */}
       <div className="p-4 border-t border-gray-200">
         <div className="text-xs text-gray-500 text-center">
-          <p>Kehilat Management v1.0</p>
-          <p>Serving our community</p>
+          <p>{tCommon('appName')} {tCommon('version')}</p>
+          <p>{tCommon('tagline')}</p>
         </div>
       </div>
     </div>

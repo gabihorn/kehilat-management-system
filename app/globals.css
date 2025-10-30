@@ -58,9 +58,18 @@
   }
 }
 
-/* Hebrew text styling */
+/* Language-specific font styling */
 [dir="rtl"] {
-  font-family: var(--font-hebrew), sans-serif;
+  font-family: 'Noto Sans Hebrew', 'Arial Hebrew', 'Helvetica', sans-serif;
+}
+
+[dir="ltr"] {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+}
+
+/* RTL-specific adjustments */
+[dir="rtl"] .space-x-reverse > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-x-reverse: 1;
 }
 
 /* Custom scrollbar */

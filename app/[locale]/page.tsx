@@ -1,6 +1,7 @@
 "use client"
 
 import { useState } from "react"
+import { useTranslations } from 'next-intl'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
@@ -11,33 +12,34 @@ import { Header } from "./components/header"
 
 export default function Dashboard() {
   const [activeModule, setActiveModule] = useState("dashboard")
+  const t = useTranslations()
 
   const stats = [
     {
-      title: "Active Members",
+      title: t('stats.activeMembers'),
       value: "342",
-      change: "+12 this month",
+      change: t('stats.activeMembersChange'),
       icon: Users,
       color: "text-blue-600",
     },
     {
-      title: "Upcoming Events",
+      title: t('stats.upcomingEvents'),
       value: "8",
-      change: "This week",
+      change: t('stats.upcomingEventsChange'),
       icon: Calendar,
       color: "text-green-600",
     },
     {
-      title: "Monthly Donations",
+      title: t('stats.monthlyDonations'),
       value: "$18,450",
-      change: "+8% from last month",
+      change: t('stats.monthlyDonationsChange'),
       icon: DollarSign,
       color: "text-purple-600",
     },
     {
-      title: "Active Volunteers",
+      title: t('stats.activeVolunteers'),
       value: "67",
-      change: "Ready to help",
+      change: t('stats.activeVolunteersChange'),
       icon: Heart,
       color: "text-red-600",
     },
@@ -45,52 +47,55 @@ export default function Dashboard() {
 
   const upcomingEvents = [
     {
-      title: "Shabbat Evening Service",
-      date: "Friday, 7:30 PM",
+      title: t('events.shabbatService'),
+      date: t('events.shabbatServiceTime'),
       attendees: 45,
-      type: "Service",
+      type: t('events.typeService'),
     },
     {
-      title: "Torah Study Group",
-      date: "Saturday, 10:00 AM",
+      title: t('events.torahStudy'),
+      date: t('events.torahStudyTime'),
       attendees: 18,
-      type: "Study",
+      type: t('events.typeStudy'),
     },
     {
-      title: "Community Dinner",
-      date: "Sunday, 6:00 PM",
+      title: t('events.communityDinner'),
+      date: t('events.communityDinnerTime'),
       attendees: 78,
-      type: "Social",
+      type: t('events.typeSocial'),
     },
     {
-      title: "Hebrew School",
-      date: "Tuesday, 4:00 PM",
+      title: t('events.hebrewSchool'),
+      date: t('events.hebrewSchoolTime'),
       attendees: 23,
-      type: "Education",
+      type: t('events.typeEducation'),
     },
   ]
 
   const recentMembers = [
     {
       name: "Sarah Cohen",
+      nameHe: "שרה כהן",
       email: "sarah.cohen@email.com",
       phone: "(555) 123-4567",
-      joinDate: "Dec 2024",
-      status: "Active",
+      joinDate: `${t('months.dec')} 2024`,
+      status: t('members.status'),
     },
     {
       name: "David Goldberg",
+      nameHe: "דוד גולדברג",
       email: "d.goldberg@email.com",
       phone: "(555) 234-5678",
-      joinDate: "Dec 2024",
-      status: "Active",
+      joinDate: `${t('months.dec')} 2024`,
+      status: t('members.status'),
     },
     {
       name: "Rachel Stern",
+      nameHe: "רחל שטרן",
       email: "rachel.stern@email.com",
       phone: "(555) 345-6789",
-      joinDate: "Nov 2024",
-      status: "Active",
+      joinDate: `${t('months.nov')} 2024`,
+      status: t('members.status'),
     },
   ]
 
@@ -105,8 +110,8 @@ export default function Dashboard() {
           <div className="max-w-7xl mx-auto">
             {/* Welcome Section */}
             <div className="mb-8">
-              <h1 className="text-3xl font-bold text-gray-900 mb-2">Shalom! Welcome to Kehilat Management</h1>
-              <p className="text-gray-600">Managing our community with care and dedication</p>
+              <h1 className="text-3xl font-bold text-gray-900 mb-2">{t('dashboard.welcome')}</h1>
+              <p className="text-gray-600">{t('dashboard.subtitle')}</p>
             </div>
 
             {/* Stats Grid */}
@@ -132,13 +137,13 @@ export default function Dashboard() {
                   <div>
                     <CardTitle className="flex items-center gap-2">
                       <Calendar className="h-5 w-5 text-blue-600" />
-                      Upcoming Events
+                      {t('events.title')}
                     </CardTitle>
-                    <CardDescription>Community activities and services</CardDescription>
+                    <CardDescription>{t('events.description')}</CardDescription>
                   </div>
                   <Button size="sm" className="gap-2">
                     <CalendarPlus className="h-4 w-4" />
-                    Add Event
+                    {t('events.addEvent')}
                   </Button>
                 </CardHeader>
                 <CardContent>
@@ -149,11 +154,11 @@ export default function Dashboard() {
                           <h4 className="font-medium text-gray-900">{event.title}</h4>
                           <p className="text-sm text-gray-600">{event.date}</p>
                         </div>
-                        <div className="text-right">
+                        <div className="text-right rtl:text-left">
                           <Badge variant="secondary" className="mb-1">
                             {event.type}
                           </Badge>
-                          <p className="text-xs text-gray-500">{event.attendees} attending</p>
+                          <p className="text-xs text-gray-500">{event.attendees} {t('events.attending')}</p>
                         </div>
                       </div>
                     ))}
@@ -167,19 +172,19 @@ export default function Dashboard() {
                   <div>
                     <CardTitle className="flex items-center gap-2">
                       <Users className="h-5 w-5 text-green-600" />
-                      Recent Members
+                      {t('members.title')}
                     </CardTitle>
-                    <CardDescription>New community members</CardDescription>
+                    <CardDescription>{t('members.description')}</CardDescription>
                   </div>
                   <Button size="sm" className="gap-2">
                     <UserPlus className="h-4 w-4" />
-                    Add Member
+                    {t('members.addMember')}
                   </Button>
                 </CardHeader>
                 <CardContent>
                   <div className="space-y-4">
                     {recentMembers.map((member, index) => (
-                      <div key={index} className="flex items-center space-x-4 p-3 bg-gray-50 rounded-lg">
+                      <div key={index} className="flex items-center space-x-4 p-3 bg-gray-50 rounded-lg rtl:space-x-reverse">
                         <Avatar>
                           <AvatarImage src={`/placeholder.svg?height=40&width=40`} />
                           <AvatarFallback>
@@ -202,11 +207,11 @@ export default function Dashboard() {
                             </span>
                           </div>
                         </div>
-                        <div className="text-right">
+                        <div className="text-right rtl:text-left">
                           <Badge variant="outline" className="text-xs">
                             {member.status}
                           </Badge>
-                          <p className="text-xs text-gray-500 mt-1">Joined {member.joinDate}</p>
+                          <p className="text-xs text-gray-500 mt-1">{t('members.joined')} {member.joinDate}</p>
                         </div>
                       </div>
                     ))}
@@ -220,27 +225,27 @@ export default function Dashboard() {
               <CardHeader>
                 <CardTitle className="flex items-center gap-2">
                   <Star className="h-5 w-5 text-yellow-600" />
-                  Quick Actions
+                  {t('actions.quickActions')}
                 </CardTitle>
-                <CardDescription>Common tasks and shortcuts</CardDescription>
+                <CardDescription>{t('actions.quickActionsDesc')}</CardDescription>
               </CardHeader>
               <CardContent>
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                   <Button variant="outline" className="h-20 flex-col gap-2">
                     <Users className="h-6 w-6" />
-                    <span className="text-sm">Member Directory</span>
+                    <span className="text-sm">{t('actions.memberDirectory')}</span>
                   </Button>
                   <Button variant="outline" className="h-20 flex-col gap-2">
                     <Calendar className="h-6 w-6" />
-                    <span className="text-sm">Event Calendar</span>
+                    <span className="text-sm">{t('actions.eventCalendar')}</span>
                   </Button>
                   <Button variant="outline" className="h-20 flex-col gap-2">
                     <DollarSign className="h-6 w-6" />
-                    <span className="text-sm">Donations</span>
+                    <span className="text-sm">{t('actions.donations')}</span>
                   </Button>
                   <Button variant="outline" className="h-20 flex-col gap-2">
                     <BookOpen className="h-6 w-6" />
-                    <span className="text-sm">Hebrew School</span>
+                    <span className="text-sm">{t('actions.hebrewSchool')}</span>
                   </Button>
                 </div>
               </CardContent>

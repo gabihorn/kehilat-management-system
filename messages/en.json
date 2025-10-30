@@ -1,0 +1,93 @@
+{
+  "common": {
+    "appName": "Kehilat",
+    "appSubtitle": "Management Suite",
+    "version": "Version 1.0",
+    "tagline": "Serving our community"
+  },
+  "dashboard": {
+    "welcome": "Shalom! Welcome to Kehilat Management",
+    "subtitle": "Managing our community with care and dedication",
+    "title": "Dashboard"
+  },
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "dashboardDesc": "Overview & Analytics",
+    "members": "Members",
+    "membersDesc": "Member Management",
+    "events": "Events",
+    "eventsDesc": "Services & Activities",
+    "donations": "Donations",
+    "donationsDesc": "Financial Contributions",
+    "volunteers": "Volunteers",
+    "volunteersDesc": "Community Helpers",
+    "education": "Hebrew School",
+    "educationDesc": "Educational Programs",
+    "communications": "Communications",
+    "communicationsDesc": "Newsletters & Announcements",
+    "reports": "Reports",
+    "reportsDesc": "Analytics & Insights",
+    "facilities": "Facilities",
+    "facilitiesDesc": "Building Management",
+    "settings": "Settings",
+    "settingsDesc": "System Configuration"
+  },
+  "stats": {
+    "activeMembers": "Active Members",
+    "activeMembersChange": "+12 this month",
+    "upcomingEvents": "Upcoming Events",
+    "upcomingEventsChange": "This week",
+    "monthlyDonations": "Monthly Donations",
+    "monthlyDonationsChange": "+8% from last month",
+    "activeVolunteers": "Active Volunteers",
+    "activeVolunteersChange": "Ready to help"
+  },
+  "events": {
+    "title": "Upcoming Events",
+    "description": "Community activities and services",
+    "addEvent": "Add Event",
+    "attending": "attending",
+    "shabbatService": "Shabbat Evening Service",
+    "shabbatServiceTime": "Friday, 7:30 PM",
+    "torahStudy": "Torah Study Group",
+    "torahStudyTime": "Saturday, 10:00 AM",
+    "communityDinner": "Community Dinner",
+    "communityDinnerTime": "Sunday, 6:00 PM",
+    "hebrewSchool": "Hebrew School",
+    "hebrewSchoolTime": "Tuesday, 4:00 PM",
+    "typeService": "Service",
+    "typeStudy": "Study",
+    "typeSocial": "Social",
+    "typeEducation": "Education"
+  },
+  "members": {
+    "title": "Recent Members",
+    "description": "New community members",
+    "addMember": "Add Member",
+    "status": "Active",
+    "joined": "Joined"
+  },
+  "actions": {
+    "quickActions": "Quick Actions",
+    "quickActionsDesc": "Common tasks and shortcuts",
+    "memberDirectory": "Member Directory",
+    "eventCalendar": "Event Calendar",
+    "donations": "Donations",
+    "hebrewSchool": "Hebrew School"
+  },
+  "months": {
+    "dec": "Dec",
+    "nov": "Nov"
+  },
+  "days": {
+    "friday": "Friday",
+    "saturday": "Saturday",
+    "sunday": "Sunday",
+    "tuesday": "Tuesday"
+  },
+  "language": {
+    "current": "English",
+    "switch": "עברית",
+    "switchTo": "Switch to Hebrew"
+  }
+}
